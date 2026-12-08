@@ -1,5 +1,9 @@
 # Machas — 3D concept site
 
+
+Live Demo Link: https://shukla-0007.github.io/machas-concept/
+
+
 React + Vite + Three.js (React Three Fiber, drei), GSAP + ScrollTrigger, Lenis smooth scroll.
 
 ```bash
